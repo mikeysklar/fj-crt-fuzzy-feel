@@ -4,6 +4,15 @@ Fruit Jam turns any DVI monitor into 1993.
 
 ![Fruit Jam CRT demo](media/demo.gif)
 
+Full size stills for blogs and posts, 1600x960, free to use:
+
+| | |
+|---|---|
+| [![REPL](media/stills/01-repl-import-code.jpg)](media/stills/01-repl-import-code.jpg) Plain DVI REPL, `import code` | [![Linux boot](media/stills/02-linux-0.99pl13-boot.jpg)](media/stills/02-linux-0.99pl13-boot.jpg) 486 booting Linux 0.99pl13 |
+| [![vi](media/stills/03-vt220-vi.jpg)](media/stills/03-vt220-vi.jpg) DEC VT220, `vi hello.c` | [![IRIX](media/stills/04-televideo-irix-hinv.jpg)](media/stills/04-televideo-irix-hinv.jpg) TeleVideo 925, IRIX `hinv` |
+| [![rogue](media/stills/05-adm3a-rogue.jpg)](media/stills/05-adm3a-rogue.jpg) ADM-3A, `rogue` | [![Solaris](media/stills/06-qume-solaris.jpg)](media/stills/06-qume-solaris.jpg) Qume QVT-102, Solaris 2.3 |
+| [![DOS](media/stills/07-msdos-mem.jpg)](media/stills/07-msdos-mem.jpg) PC VGA, MS-DOS 6.00 `mem` | |
+
 CircuitPython on an Adafruit Fruit Jam draws old terminals over DVI: phosphor glow, slow fade, scanlines, flicker and serial line speed. It loops through about 5 minutes of sessions from 1993.
 
 | Terminal | Session |
